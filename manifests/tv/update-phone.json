@@ -14,11 +14,12 @@
   "packageName": "",
   "notes": "默认优先播放CCTV1，无CCTV1时播放Oh Muang Lao TV；播放错误、长时间缓冲或画面卡住时自动在两个频道间切换。",
   "sha256": "3b019a45ceeb9a811602c66c57efc82e8109f751fdbc30e0ea2d188b41a4c976",
-  "apkUrl": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-tv-v4.1.15-86/tv-4.1.15-86.apk",
-  "downloadUrl": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-tv-v4.1.15-86/tv-4.1.15-86.apk",
-  "url": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-tv-v4.1.15-86/tv-4.1.15-86.apk",
+  "apkUrl": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-tv-v4.1.15-86/_4.1.15_.apk",
+  "downloadUrl": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-tv-v4.1.15-86/_4.1.15_.apk",
+  "url": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-tv-v4.1.15-86/_4.1.15_.apk",
   "downloadPageUrl": "https://mkit-20261016hi.tail3fe159.ts.net/dl?app=tv",
   "mirrorUrls": [
+    "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-tv-v4.1.15-86/_4.1.15_.apk",
     "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-tv-v4.1.15-86/tv-4.1.15-86.apk",
     "https://mkit-20261016hi.tail3fe159.ts.net/apk/tv-latest.apk"
   ],
@@ -26,6 +27,6 @@
   "minSupportedCode": 0,
   "updateAvailable": true,
   "publishedAt": 1797156898414,
-  "generatedAt": "2026-12-13T10:16:10.082Z",
+  "generatedAt": "2026-12-13T10:19:30.714Z",
   "githubReleaseUrl": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/tag/wanxiang-tv-v4.1.15-86"
 }
