@@ -22,10 +22,10 @@
     "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-drama-v4.1.10-149/drama-4.1.10-149.apk",
     "https://mkit-20261016hi.tail3fe159.ts.net/apk/drama-latest.apk"
   ],
-  "forceUpdate": false,
+  "forceUpdate": true,
   "minSupportedCode": 0,
   "updateAvailable": true,
   "publishedAt": 1797156287192,
-  "generatedAt": "2026-12-13T10:04:53.573Z",
+  "generatedAt": "2026-12-13T10:16:08.055Z",
   "githubReleaseUrl": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/tag/wanxiang-drama-v4.1.10-149"
 }
