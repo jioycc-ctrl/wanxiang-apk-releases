@@ -17,14 +17,15 @@
   "apkUrl": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-movie-v4.2.20-177/movie-4.2.20-177.apk",
   "downloadUrl": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-movie-v4.2.20-177/movie-4.2.20-177.apk",
   "url": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-movie-v4.2.20-177/movie-4.2.20-177.apk",
+  "downloadPageUrl": "https://mkit-20261016hi.tail3fe159.ts.net/dl?app=movie",
   "mirrorUrls": [
     "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-movie-v4.2.20-177/movie-4.2.20-177.apk",
     "https://mkit-20261016hi.tail3fe159.ts.net/apk/movie-latest.apk"
   ],
-  "forceUpdate": false,
+  "forceUpdate": true,
   "minSupportedCode": 0,
   "updateAvailable": true,
   "publishedAt": 1797085077748,
-  "generatedAt": "2026-12-12T14:18:04.778Z",
+  "generatedAt": "2026-12-13T10:16:05.689Z",
   "githubReleaseUrl": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/tag/wanxiang-movie-v4.2.20-177"
 }
