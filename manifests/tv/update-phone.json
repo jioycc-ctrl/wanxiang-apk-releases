@@ -18,15 +18,16 @@
   "apkUrl": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-tv-v4.3.6-100/tv-4.3.6-100.apk",
   "downloadUrl": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-tv-v4.3.6-100/tv-4.3.6-100.apk",
   "url": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-tv-v4.3.6-100/tv-4.3.6-100.apk",
-  "downloadPageUrl": "https://wanxiang-hk.vip/dl?app=tv",
+  "downloadPageUrl": "https://mkit-20261016hi.tail3fe159.ts.net/dl?app=tv",
   "mirrorUrls": [
     "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/download/wanxiang-tv-v4.3.6-100/tv-4.3.6-100.apk",
+    "http://127.0.0.1:8080/apk/tv-latest.apk",
     "https://mkit-20261016hi.tail3fe159.ts.net/apk/tv-latest.apk"
   ],
   "forceUpdate": true,
   "minSupportedCode": 0,
   "updateAvailable": true,
-  "publishedAt": 1797313849392,
-  "generatedAt": "2026-12-15T05:50:55.866Z",
+  "publishedAt": 1797313865034,
+  "generatedAt": "2026-12-15T05:51:08.805Z",
   "githubReleaseUrl": "https://github.com/jioycc-ctrl/wanxiang-apk-releases/releases/tag/wanxiang-tv-v4.3.6-100"
 }
